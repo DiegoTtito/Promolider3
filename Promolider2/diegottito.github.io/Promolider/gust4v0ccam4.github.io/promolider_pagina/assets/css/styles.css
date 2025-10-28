@@ -1,0 +1,1133 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&amp;display=swap');
+
+/* Configuración general */
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Sección 2 */
+:root {
+    /* Colores del nuevo diseño (dark/purple) */
+    --color-dark-bg: #1C1825; /* Fondo principal oscuro */
+    --color-form-bg: #120F16; /* Fondo del formulario (ligeramente más oscuro) */
+    --color-purple: #4B00FF; /* Borde y detalles sutiles */
+    --color-cta: #5E3FF9; /* Botón CTA principal (Morado vibrante) */
+    --color-text: #FFFFFF;
+    --color-subtle: #C4C4C4;
+    --radius-l: 12px;
+}
+
+/* Aplicación de 100vh a la sección para el diseño full-screen */
+.full-height-section {
+    min-height: 100vh;
+    width: 100%;
+    box-sizing: border-box; 
+    padding: 0;
+    margin: 0;
+}
+
+/* ================================================= */
+/* 1. ESTILOS SECCIÓN HERO (HERO-REDISEÑO) */
+/* ================================================= */
+
+.hero-rediseño {
+    background: linear-gradient(360deg, #1E0077 0%, #01001F 50%) !important;
+    color: var(--color-text);
+    position: relative; 
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+}
+
+/* Contenedor principal de las tres columnas (Texto | Imagen | Formulario) */
+.hero-container-rediseño {
+    width: 100%;
+    /* Mantenemos un ancho amplio */
+    max-width: 1900px; 
+    height: 100vh; 
+    margin: 0 auto;
+    padding: 0 40px; 
+    display: flex;
+    /* Usamos space-between para distribuir los elementos en el ancho disponible. */
+    justify-content: space-between; 
+    align-items: center; 
+    z-index: 3; 
+}
+
+
+/* ================================================= */
+/* 2. COLUMNA IZQUIERDA: TEXTO Y LLAMADA A LA ACCIÓN */
+/* ================================================= */
+
+.hero-text-content-rediseño {
+    flex: 0 0 auto; 
+    /* Mantenemos este ancho alto (600px) para que domine el espacio,
+       pero la reducción de font-size hará que el título quepa en 3 líneas. */
+    max-width: 700px; 
+    padding-right: 0px; 
+    text-align: left; 
+    background-color: transparent; 
+    padding: 0; 
+}
+
+.masterclass-tag {
+    font-size: 1em;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    color: var(--color-text); 
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    border: 1px solid var(--color-text); 
+    padding: 5px 10px;
+    display: inline-block;
+    border-radius: 50px;
+}
+
+.hero-title-rediseño {
+    /* CLAVE: Reducimos el font-size máximo de 4.2rem a 3.8rem
+       para que el texto quepa en 3 líneas dentro del max-width de 600px. */
+    font-size: clamp(2.5rem, 5vw, 3.9rem); 
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 30px;
+}
+
+.hero-description-rediseño {
+    /* Ajustamos el font-size para que respire mejor en el ancho de 600px. */
+    font-size: 1.5em; 
+    line-height: 1.6;
+    color: var(--color-subtle);
+    margin-bottom: 50px;
+    max-width: 100%;
+
+    border-left: 5px solid #4B00FF; /* Borde de 5px con color morado */
+    padding-left: 20px; /* Separación del borde al texto */
+}
+
+.hero-features-rediseño {
+    display: flex;
+    justify-content: flex-start; 
+    gap: 30px; 
+    margin-top: 50px;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.feature-item-rediseño {
+    max-width: 100px; 
+}
+
+.feature-item-rediseño .icon {
+    font-size: 2.5em; 
+    color: var(--color-text); 
+    display: block;
+    margin-bottom: 8px;
+}
+
+.feature-item-rediseño p {
+    font-size: 0.8em;
+    line-height: 1.4;
+    color: var(--color-subtle);
+}
+
+
+/* ================================================= */
+/* 3. COLUMNA CENTRAL: IMAGEN DE LA CHICA */
+/* ================================================= */
+
+
+.hero-floating-image {
+    position: static; 
+    /* CLAVE: Reducimos la imagen a 450px para que el texto sea más ancho */
+    flex: 0 0 450px; 
+    max-width: 600px;
+    
+    height: 100vh; 
+    object-fit: cover; 
+    object-position: center top; 
+    
+    transform: none; 
+    filter: none; 
+    opacity: 1; 
+    z-index: 2; 
+    pointer-events: none;
+}
+
+
+/* ================================================= */
+/* 4. COLUMNA DERECHA: FORMULARIO */
+/* ================================================= */
+
+.hero-form-content-rediseño {
+    flex: 0 0 auto; 
+    /* CLAVE: Reducimos el formulario a 400px para que sea el elemento más compacto */
+    max-width: 500px;
+    padding-left: 0px; 
+    display: flex; 
+    align-items: center;
+    height: 100%;
+}
+
+.form-card-rediseño {
+    width: 100%;
+    /* El borde morado para el efecto "neón" */
+    border: 3px solid #4B00FF; 
+    /* Aumentamos el padding para darle más espacio, como en la imagen */
+    padding: 50px 30px; 
+    border-radius: 50px;
+    /* Sombra sutil para despegarlo del fondo */
+    box-shadow: 0 5px 30px rgba(0, 0, 0, 0.9); 
+    text-align: left;
+}
+
+.form-title-rediseño {
+    font-size: 2.2em; /* Ligeramente más grande y dominante */
+    font-weight: 700;
+    color: var(--color-text);
+    margin-bottom: 40px; /* Más espacio entre el título y el primer input */
+    text-align: center;
+}
+
+.input-group {
+    margin-bottom: 20px; 
+}
+
+.input-group label {
+    display: block; 
+    color: var(--color-text);
+    font-size: 1em;
+    margin-bottom: 8px;
+}
+
+.input-group input {
+    width: 100%;
+    /* Altura de input ajustada a 15px */
+    padding: 15px 25px; 
+    background-color: var(--color-text); 
+    border: 1px solid #ddd; 
+    border-radius: 50px; 
+    color: #333; /* Texto que escribe el usuario */
+    font-size: 1.1em;
+    box-sizing: border-box;
+}
+
+.input-group input::placeholder {
+    color: #888; /* Gris suave para que no compita con el texto del usuario */
+    font-weight: 500;
+}
+
+.cta-form-button-rediseño {
+    width: 100%;
+    /* Aseguramos la altura */
+    padding: 14px 11px; 
+    margin-top: 20px; /* Más espacio antes del botón */
+    
+    /* Usamos el color CTA vibrante */
+    background-color: #4B00FF;
+    
+    color: white;
+    font-size: 1.15em; 
+    font-weight: 700;
+    border: none;
+    
+    /* CLAVE: Bordes más redondeados, similar a los inputs */
+    border-radius: 50px; 
+    
+    cursor: pointer;
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.cta-form-button-rediseño:hover {
+    background-color: #4B00FF; 
+    box-shadow: 0 0 15px #4B00FF;
+}
+
+.form-footer-text {
+    font-size: 0.85em; 
+    color: var(--color-subtle);
+    margin-top: 20px;
+    text-align: center;
+}
+
+.form-card-rediseño .hero-features-rediseño {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    
+    /* ⭐ CLAVE: Reducimos el margen superior a 15px para acercarlo al texto de arriba */
+    margin-top: 15px; /* Ajustado de 40px a 15px */
+    
+    padding-top: 20px; /* Mantenemos este padding para la separación interna */
+    text-align: center;
+}
+
+/* ⭐ AÑADIDO: ESTILOS DE LOS ÍCONOS DE BENEFICIOS */
+
+.form-card-rediseño .feature-item-rediseño {
+    /* 1. Aumentamos el ancho máximo para darle espacio al ícono grande. */
+    max-width: 120px;
+}
+
+.form-card-rediseño .feature-item-rediseño .feature-icon-fa {
+    /* 2. Aplicamos el tamaño grande a la clase de Font Awesome. */
+    font-size: 4em;
+    color: #4B00FF; /* Color brillante CTA */
+    display: block;
+    margin-bottom: 8px;
+    text-shadow: 0 0 5px rgba(94, 63, 249, 0.5);
+}
+
+/* ⚠️ Nota: El selector original '.feature-item-rediseño .icon' fue eliminado 
+   o sobrescrito en favor de este selector más específico y correcto.
+   Si en tu HTML usas <span class="icon">, este es el código que se debe usar: */
+.form-card-rediseño .feature-item-rediseño .icon {
+    font-size: 4em;
+    color: var(--color-cta); 
+    display: block;
+    margin-bottom: 8px;
+    text-shadow: 0 0 5px rgba(94, 63, 249, 0.5);
+}
+
+.feature-item-rediseño p {
+    font-size: 0.75em;
+    line-height: 1.3;
+    color: var(--color-subtle);
+    font-weight: 500;
+}
+
+/* ================================================= */
+/* 5. RESPONSIVIDAD */
+/* ================================================= */
+
+@media (max-width: 1500px) { 
+    .hero-text-content-rediseño {
+        /* Se mantiene ancho */
+        max-width: 550px;
+    }
+    .hero-floating-image {
+        /* Se mantiene en el medio */
+        flex: 0 0 400px;
+        max-width: 400px;
+    }
+    .hero-form-content-rediseño {
+        /* Se mantiene compacto */
+        max-width: 380px;
+    }
+}
+
+
+@media (max-width: 1200px) {
+    .hero-container-rediseño {
+        padding: 0 20px;
+    }
+    .hero-text-content-rediseño {
+        /* Reduce para no apretar demasiado la imagen central */
+        max-width: 480px;
+        padding-right: 20px;
+    }
+    .hero-floating-image {
+        flex: 0 0 380px;
+        max-width: 380px;
+    }
+    .hero-form-content-rediseño {
+        max-width: 350px;
+        padding-left: 20px;
+    }
+}
+
+
+@media (max-width: 992px) {
+     /* Transición a diseño apilado para tablets y móviles */
+    .hero-rediseño {
+        min-height: auto; 
+    }
+    
+    .hero-container-rediseño {
+        height: auto;
+        min-height: 100vh;
+        flex-direction: column; 
+        align-items: center;
+        padding: 50px 20px;
+    }
+
+    .hero-floating-image {
+        display: none; 
+    }
+    
+    .hero-text-content-rediseño,
+    .hero-form-content-rediseño {
+        flex: 1 1 100%;
+        max-width: 100%; /* Ocupa todo el ancho disponible en móvil */
+        padding: 0;
+        margin-top: 20px;
+        box-sizing: border-box;
+    }
+
+    .hero-text-content-rediseño {
+        text-align: center;
+    }
+    
+    .hero-features-rediseño {
+        justify-content: center;
+    }
+}
+
+/* Sección 3 */
+/* ================================================= */
+/* 3. ESTILOS SECCIÓN MASTERCLASS DAYS */
+/* ================================================= */
+
+.masterclass-days-section {
+    min-height: 100vh;
+    background-color: #01001F; 
+    color: var(--color-text);
+    padding-top: 100px; 
+    padding-bottom: 100px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.masterclass-container {
+    /* ⭐ AÑADIDO: Limita el ancho del contenido a 1900px */
+    max-width: 1900px; 
+    /* Centra el contenedor horizontalmente */
+    width: 100%;
+    margin: 0 auto;
+
+    display: flex;
+    /* Usamos space-between para distribuir los elementos en el ancho disponible. */
+    justify-content: center; 
+    align-items: center; 
+    gap: 80px;
+    z-index: 3; 
+}
+
+.section-title-masterclass {
+    /* Estilo del título: MAYÚSCULAS y NEGRITA */
+    font-size: clamp(2rem, 4vw, 3.9rem);
+    font-weight: 800;
+    line-height: 1.2;
+    color: var(--color-text);
+    margin-bottom: 0px; /* Espacio debajo del título */
+}
+
+.text-cta-bold {
+    color: var(--color-cta); /* Texto en morado vibrante */
+    font-weight: 800;
+}
+
+/* --- Estilos de la Tarjeta de Contenido --- */
+
+.card-masterclass {
+    /* Fondo más oscuro, similar al formulario del Hero */
+    background: linear-gradient(360deg,  #01001F 0%, #1E0077 100%); 
+    border-radius: 50px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.7);
+    text-align: left;
+    transition: transform 0.3s ease;
+    padding: 20px;
+}
+
+.card-masterclass:hover {
+    transform: translateY(-5px); 
+}
+
+.card-masterclass .card-body {
+    padding: 30px 20px;
+}
+
+.day-title {
+    /* Estilo para "Día 1", "Día 2", etc. */
+    font-size: 3rem;
+    font-weight: 800;
+    color: var(--color-cta); /* Morado vibrante */
+    margin-bottom: 15px;
+    text-align: center;
+    color: var(--color-text); /* Blanco para que destaque */
+}
+
+.day-subtitle {
+    /* Estilo para el título principal del contenido */
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--color-text);
+    min-height: 100px; /* Mantiene la altura consistente para subtítulos de diferente longitud */
+    line-height: 1.3;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.day-content {
+    font-size: 1.2rem;
+    color: var(--color-subtle);
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* --- Estilos de las Cajas de Bono/Resultado/Idea --- */
+
+.bonus-box {
+    padding: 0px;
+    border-radius: 0px;
+    margin-top: 20px;
+}
+
+.bonus-title {
+    font-weight: 700;
+    font-size: 1.2em;
+    color: var(--color-cta);
+    margin-bottom: 5px;
+    text-transform: uppercase;
+}
+
+.bonus-text {
+    font-size: 1.2em;
+    color: var(--color-subtle);
+    margin-bottom: 0;
+}
+
+/* Estilo distintivo para el cuadro de la idea clave (Día 3 en la imagen) */
+.idea-box {
+    background-color: #4B00FF; /* Fondo con el color CTA */
+    color: white;
+    padding: 10px;
+    border-radius: 50px;
+    margin-top: 20px;
+    
+    /* ⭐ CLAVE: Agregamos un margen para separar el cuadro del párrafo de abajo */
+    margin-bottom: 20px; 
+    
+    font-weight: 600;
+    font-size: 1.2rem;
+    line-height: 1.3;
+    text-align: center;
+}
+
+/* --- Estilos de los Iconos --- */
+.day-icon {
+    /* ⭐ CLAVE: Centra el contenido (el ícono) horizontalmente */
+    text-align: center; 
+}
+
+.day-icon i {
+    color: #4B00FF; /* Color Morado para los iconos */
+    /* ⭐ AUMENTAMOS EL TAMAÑO DE LA FUENTE: de un tamaño no especificado a 5em */
+    font-size: 5em; 
+    margin-top: 30px; /* Más margen superior para separarlo del contenido de texto */
+    margin-bottom: 15px; /* Margen inferior para separarlo del borde */
+}
+
+.card-masterclass .card-body {
+    /* Aumentamos el padding interno de las tarjetas de 30px a 40px */
+    padding: 30px 30px;
+}
+
+/* --- Responsividad --- */
+
+@media (max-width: 992px) {
+    .day-card {
+        max-width: 450px; /* Limita el ancho de la tarjeta en tablets para que no se estire demasiado */
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .day-subtitle {
+        min-height: auto; /* Desactiva la altura mínima en móvil */
+        font-size: 1.3rem;
+    }
+    .day-content, .bonus-text {
+        font-size: 1em;
+    }
+    .section-title-masterclass {
+        font-size: 2.5rem;
+    }
+}
+
+/* Sección Marketing */
+/* --- Sección de Marketing (LeadBoost) --- */
+:root {
+    --color-dark-bg: #01001F; 
+    --color-form-bg: #01001F; 
+    --color-purple: #4A30B8; 
+    --color-cta: #5E3FF9; 
+    --color-text: #FFFFFF;
+    --color-subtle: #C4C4C4;
+    --radius-l: 12px;
+}
+
+/* ================================================= */
+/* 4. ESTILOS SECCIÓN MASTERCLASS DIFERENTE (PILOTES) */
+/* ================================================= */
+
+.masterclass-why-different {
+    min-height: 100vh;
+    /* Fondo: Gradiente sutil Morado/Oscuro para imitar la imagen */
+    background: linear-gradient(20deg, #A855F7 0%, #E0CCFF 50%, #4F46E5 100%);
+    color: var(--color-text);
+    padding-top: 100px;
+    padding-bottom: 100px;
+    display: flex; 
+    flex-direction: column; 
+    justify-content: center; /* Centra el contenido verticalmente */
+    align-items: center; /* Centra el contenido horizontalmente (si el ancho es menor al 100%) */
+}
+
+/* --- Nuevo Estilo: Contenedor para limitar el ancho --- */
+.differentiation-container {
+    /* ⭐ CLAVE: Limita el ancho del contenido */
+    max-width: 1900px; 
+    width: 100%;
+    margin: 0 auto; /* Centra el contenedor */
+    padding: 0 40px; /* Padding lateral */
+}
+
+/* ⭐ IMPORTANTE: Necesitas un wrapper para las 3 tarjetas */
+.pillars-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: stretch; 
+    /* Usamos un gap amplio para separarlas (similar a la sección anterior) */
+    gap: 80px; 
+    margin-top: 50px;
+}
+
+.section-title-different {
+    /* Título muy grande y audaz */
+    font-size: clamp(2.5rem, 5vw, 3.9rem);
+    font-weight: 800;
+    line-height: 1.1;
+    color: var(--color-form-bg);
+    margin-bottom: 30px;
+}
+
+.text-cta-bold {
+    color: var(--color-cta); /* Morado vibrante para destacar la palabra clave */
+    font-weight: 900;
+}
+
+/* Estilo para la caja de texto central (similar a la caja negra de la imagen) */
+.framed-concept-box {
+    background-color: #01001F; /* Fondo muy oscuro */
+    border-radius: 50px;
+    padding: 15px 30px;
+    margin-bottom: 0px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+}
+
+.framed-concept-box p {
+    font-size: 1.6rem;
+    font-weight: 500;
+    color: var(--color-text);
+    margin: 0;
+}
+
+.section-subtitle-different {
+    font-size: 1.75rem;
+    color: var(--color-form-bg);
+    line-height: 1.6;
+    max-width: 1000px; /* Limita el ancho del texto */
+    margin: 0 auto 50px auto;
+}
+
+/* --- Estilos de las Tarjetas de Pilares --- */
+
+.pillar-card {
+    /* Gradiente Morado que imita el diseño de las 3 tarjetas del ejemplo */
+    background: linear-gradient(180deg, #1E0077 0%, #A855F7 100%);
+    border: none;
+    border-radius: 50px;
+    box-shadow: 0 5px 30px rgba(0, 0, 0, 0.6);
+    color: var(--color-text);
+    transition: transform 0.3s ease;
+    
+    /* ⭐ CLAVE 1: CONFIGURAR FLEXBOX */
+    display: flex;
+    flex-direction: column; /* Apila el contenido verticalmente */
+    height: 100%; /* Asegura que la tarjeta ocupe toda la altura disponible */
+    padding: 30px; /* Asegura un padding interno para evitar que el ícono toque el borde */
+}
+
+.pillar-card:hover {
+    transform: translateY(-8px); /* Efecto de elevación */
+}
+
+.pillar-icon i {
+    color: var(--color-text); /* Iconos en blanco */
+    font-size: 5em;
+    margin-bottom: 20px;
+}
+
+.pillar-title {
+    font-size: 1.75rem;
+    font-weight: 800;
+    margin-bottom: 5px;
+    color: var(--color-text);
+}
+
+.pillar-description {
+    font-size: 1.3rem;
+    font-weight: 400;
+    color: var(--color-subtle); /* Texto secundario en color sutil */
+    margin-bottom: 0;
+    margin-bottom: 25px;
+}
+
+/* --- Responsividad --- */
+
+@media (max-width: 768px) {
+    .section-title-different {
+        font-size: 2rem;
+    }
+    .framed-concept-box p {
+        font-size: 1.1rem;
+    }
+    .section-subtitle-different {
+        font-size: 1.1rem;
+    }
+    .pillar-card {
+        padding: 30px 20px;
+    }
+}
+
+
+/* --- Sección de Ganar Dinero --- */
+.testimonial-authority-section {
+    /* El fondo es el degradado morado-blanco/lavanda (como en la referencia) */
+    background: linear-gradient(165deg, #A855F7 0%, #E0CCFF 50%, #4F46E5 100%);
+    color: var(--color-dark-bg); /* Texto oscuro/negro sobre fondo claro */
+    min-height: 100vh;
+    
+    /* ⭐ CLAVE: Asegura el ancho completo y centraliza el contenido verticalmente */
+    display: flex;
+    flex-direction: column; /* Coloca el wrapper centrado verticalmente */
+    justify-content: center; /* Centra el contenido verticalmente */
+    align-items: center;
+
+}
+
+.testimonial-wrapper {
+    max-width: 1900px; /* ⭐ CLAVE: Aplica el ancho máximo aquí */
+    width: 100%;
+    margin: 0 auto; /* Centra el contenedor horizontalmente */
+    padding: 0 15px; /* Padding por defecto para evitar que el contenido toque los bordes */
+    height: 100%; 
+    
+    /* ⭐ AÑADIDO: Habilitar Flexbox en el wrapper para que la fila (.row) sepa su altura */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* --- Estructura de Columnas (Bootstrap CSS debería manejar el 50/50, 
+   pero estos estilos complementan el padding/color) --- */
+
+.testimonial-authority-section .content-col {
+    /* Asegura que el contenido se alinee a la izquierda y el color de texto sea oscuro */
+    color: var(--color-dark-bg);
+    /* El padding p-5 de Bootstrap en el HTML es suficiente para la separación. */
+}
+
+.testimonial-authority-section .row { 
+    height: 100%; /* ⭐ CLAVE: Limita la altura de la fila al 100% del wrapper */
+    width: 100%;
+    margin: 0; /* Quita el margen negativo que Bootstrap agrega a veces */
+    display: flex; /* Asegura que las columnas se alineen correctamente */
+    align-items: stretch;
+}
+
+.testimonial-authority-section .image-col {
+    /* Ocupa el 50% derecho de la pantalla */
+    height: 100%; 
+    position: relative;
+    overflow: hidden; 
+    display: flex; 
+    flex-direction: column; 
+    justify-content: center;
+}
+
+
+/* --- Título y Texto --- */
+
+.testimonial-title {
+    font-size: clamp(2rem, 4vw, 3.9rem);
+    font-weight: 800;
+    line-height: 1.1;
+    color: var(--color-dark-bg); /* Título en negro/oscuro */
+}
+
+.testimonial-title .text-cta-bold {
+    /* La palabra "AUTORIDAD" se destaca en el color CTA (Morado) */
+    color: var(--color-dark-bg); 
+}
+
+.quote-block {
+    font-size: clamp(1.1rem, 1.5vw, 1.75rem);
+    font-weight: 500;
+    line-height: 1.6;
+    margin-left: 0;
+    padding-left: 0px;
+}
+
+.key-quote {
+    font-weight: 700;
+    font-size: clamp(1.2rem, 1.8vw, 1.75rem);
+    color: var(--color-dark-bg); /* Texto más audaz en color oscuro */
+    
+}
+
+
+/* --- Estilos de la Imagen (SOLUCIÓN al espacio vacío) --- */
+
+.image-wrapper {
+    /* ⭐ CLAVE: Eliminar las restricciones de 50% 50% */
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    /* No se necesita top y left si la imagen es el único contenido. */
+}
+
+.authority-photo {
+    /* Esta clase debe aplicarse a la etiqueta <img> */
+    width: 100%; 
+    height: 100%;
+    /* ⭐ CLAVE: Asegura que la imagen cubra toda la columna sin distorsionarse */
+    object-fit: cover; 
+    display: block;
+}
+
+
+/* --- Responsividad (Ajustado) --- */
+
+@media (max-width: 991px) {
+    /* En móvil, la imagen va arriba o abajo y el fondo es oscuro */
+    .testimonial-authority-section {
+        background: linear-gradient(165deg, #A855F7 0%, #E0CCFF 50%, #4F46E5 100%); /* ⭐ Única línea para el fondo oscuro */
+        min-height: auto; 
+        padding-top: 40px;
+        padding-bottom: 0px;
+        /* ⭐ CLAVE: Usa align-items: center para centrar horizontalmente el wrapper */
+        flex-direction: column;
+        align-items: center; 
+    }
+
+    .testimonial-authority-section .row {
+        flex-direction: column; /* Apila las columnas */
+        height: auto; /* Permite que crezca la fila */
+    }
+    
+
+    .testimonial-authority-section .content-col {
+        color: var(--color-dark-bg); /* Texto blanco sobre fondo oscuro */
+        order: 1; /* Texto abajo */
+        padding: 30px 15px; /* Padding ajustado en móvil */
+        text-align: left; /* Mantenemos la alineación a la izquierda */
+    }
+    .testimonial-title, .key-quote, .quote-block {
+        color: var(--color-dark-bg); 
+    }
+    .testimonial-authority-section .image-col {
+        order: 2; /* Imagen arriba */
+        min-height: 400px; /* ⭐ CLAVE: Altura fija y razonable para la imagen en móvil */
+        height: 300px; /* Fija la altura de la columna de imagen */
+    }
+    .image-wrapper {
+        /* Se quita la limitación de tamaño también en móvil si existiera */
+        width: 100%;
+        height: 100%;
+    }
+    .authority-photo {
+        opacity: 1;
+        /* La imagen ocupará el 100% de la columna que ahora está arriba */
+    }
+    .quote-block {
+        
+        padding-left: 0px;
+    }
+    .key-quote {
+        color: var(--color-dark-bg);
+    }
+}
+
+/* Sección de Copyright */
+/* --- Sección Final (Llamada a la acción) --- */
+:root {
+    --color-purple: #1E0077;
+    --color-cta: #5E3FF9;
+    --color-dark-bg: #1C1825; /* Morado/Negro Oscuro de la sección */
+    --color-text: #FFFFFF;
+    --color-subtle: #C4C4C4;
+}
+
+.final-cta-section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Centra el contenido verticalmente */
+    align-items: center; /* Centra el contenido horizontalmente */
+    background-image: 
+        /* ⭐ MODIFICADO: Cambiamos 0.7 por 0.9 para aumentar la opacidad y saturación del #1E0077 */
+        linear-gradient(rgba(25, 25, 112, 0.85), rgba(25, 25, 112, 0.85)), /* El color #007BFF es (0, 123, 255) */
+        url('../img/fondo.jpg'); /* Tu URL de imagen */
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    color: var(--color-text, #FFFFFF);
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.final-cta-wrapper {
+    /* ⭐ CLAVE: Aplica el límite de ancho */
+    max-width: 1900px; 
+    width: 100%;
+    
+    /* Asegura que el contenido esté alineado en el centro del wrapper */
+    text-align: center; 
+    
+    /* Agregamos padding lateral */
+    padding: 0 40px; 
+    
+    /* Aseguramos que esté por encima del overlay */
+    position: relative; 
+    z-index: 2; 
+}
+
+/* Pseudo-elemento para el overlay oscuro/morado */
+.final-cta-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Overlay semi-transparente morado/oscuro para hacer el texto legible */
+    background-color: rgba(30, 20, 50, 0.7); 
+    z-index: 1;
+}
+
+/* Asegurar que todo el contenido esté por encima del overlay */
+.final-cta-section > .container {
+    position: relative;
+    z-index: 2;
+}
+
+/* --- Título Principal --- */
+
+.cta-title {
+    font-size: clamp(2.5rem, 5vw, 3.9rem);
+    font-weight: 800;
+    line-height: 1.1;
+    color: var(--color-text, #FFFFFF);
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    
+    /* CAMBIO CLAVE: Fuerza a que no haya saltos de línea */
+    white-space: nowrap; 
+}
+
+.cta-title .text-highlight {
+    /* El texto "A LA ACCIÓN" con degradado morado */
+    color: transparent; 
+    background: #4B00FF;
+    -webkit-background-clip: text;
+    background-clip: text;
+}
+
+.cta-subtitle-dark {
+    /* ⭐ CLAVE: El background morado oscuro de la referencia */
+    background: linear-gradient(90deg, #8A57E3 0%, var(--color-cta, #5E3FF9) 30%); /* Un morado oscuro que contrasta bien */
+    
+    font-size: clamp(1.5rem, 3vw, 1.75rem);
+    font-weight: 500;
+    
+    /* ⭐ CLAVE: Color de texto blanco para contraste */
+    color: var(--color-text, #FFFFFF); 
+    
+    margin-bottom: 30px;
+    
+    /* ⭐ CLAVE: Ajustes de display y padding para crear el bloque ⭐ */
+    display: inline-block; /* Permite que el fondo se ajuste solo al ancho del texto */
+    padding: 10px 30px; /* Espacio alrededor del texto */
+    border-radius: 5px; /* Bordes ligeramente redondeados */
+}
+
+.cta-description {
+    font-size: clamp(1.1rem, 1.5vw, 1.75rem);
+    font-weight: 400;
+    line-height: 1.6;
+    color: var(--color-subtle, #C4C4C4);
+    max-width: 1000px;
+}
+
+/* --- Botón CTA --- */
+
+.btn-cta-final {
+    /* Estilo del botón: Texto blanco con borde/fondo morado */
+    background-color: transparent;
+    color: var(--color-text, #FFFFFF);
+    font-weight: 700;
+    border: 5px solid #1E0077;
+    border-radius: 50px;
+    padding: 15px 40px;
+    text-decoration: none;
+    font-size: 1.5rem;
+    transition: all 0.3s ease;
+    /* Para que el botón no se vea afectado por la animación de pulso, si la hay */
+    display: inline-block; 
+}
+
+.btn-cta-final:hover {
+    background-color: #1E0077;
+    color: var(--color-text, #FFFFFF);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px #1E0077;
+}
+
+.cta-footer-text {
+    font-size: 1.3rem;
+    color: var(--color-subtle, #C4C4C4);
+    font-weight: 300;
+    margin-top: 15px !important;
+}
+
+/* Ajuste de responsividad para evitar desbordamiento en móviles si la línea es demasiado larga */
+@media (max-width: 768px) {
+    .cta-title {
+        /* Permite el salto de línea en móviles para evitar scroll horizontal */
+        white-space: normal; 
+        /* Reducir el tamaño de fuente para que quepa mejor */
+        font-size: clamp(2rem, 8vw, 3rem); 
+    }
+}
+
+/* Sección de Copyright */
+:root {
+    --color-dark-bg: #1C1825; 
+    --color-cta: #1E0077;    
+    --color-text: #FFFFFF;
+    --color-subtle: #C4C4C4;
+}
+
+.bonos-section {
+    background: linear-gradient(360deg, #1E0077 0%, #01001F 50%) !important;
+    color: var(--color-text);
+    padding-top: 80px;
+    padding-bottom: 80px;
+    text-align: center;
+    min-height: 100vh;
+    /* ⭐ AÑADIDO: Habilita Flexbox */
+    display: flex;
+    flex-direction: column;
+    
+    /* ⭐ CLAVE: Centra el contenido verticalmente (arriba/abajo) */
+    justify-content: center; 
+    
+    /* ⭐ Centra el contenido horizontalmente */
+    align-items: center;
+
+}
+.bonos-wrapper {
+    /* ⭐ AÑADIDO: Aplicamos aquí el límite de ancho */
+    max-width: 1900px;
+    width: 100%;
+    
+    /* El margen horizontal ya no es tan crítico, pero lo mantenemos para centrar el wrapper */
+    margin: 0 auto; 
+    
+    /* Ajustamos el padding lateral para que no se pegue el contenido */
+    padding: 0 40px; 
+}
+
+.bonos-title {
+    font-size: clamp(2rem, 5vw, 3.9rem);
+    font-weight: 800;
+    line-height: 1.1;
+    color: var(--color-text);
+}
+
+/* --- Lista de Bonos --- */
+
+.bonos-list {
+    max-width: 1100px; /* Limita el ancho de la lista */
+    text-align: left;
+}
+
+.bono-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* Distribuye el contenido y el icono */
+    padding: 15px 25px;
+    margin-bottom: 15px;
+    
+    /* Borde Morado */
+    border: 2px solid #4B00FF;
+    border-radius: 50px;
+    
+    transition: background-color 0.3s ease;
+}
+
+.bono-item:hover {
+    background-color: rgba(94, 63, 249, 0.1); /* Sutil fondo al pasar el ratón */
+}
+
+.bono-item p {
+    font-size: 1.75rem;
+    font-weight: 500;
+    color: var(--color-text);
+    margin: 0;
+    flex-grow: 1;
+    text-align: left;
+}
+
+.bono-icon {
+    font-size: 4rem;
+    color: var(--color-cta);
+    margin-right: 20px;
+    text-align: center;
+    min-width: 90px; /* Espacio fijo para el ícono */
+}
+
+/* --- Botón CTA --- */
+
+.btn-cta-bonos {
+    /* Mismo estilo que el botón "RESERVAR MI CUPO GRATUITO AHORA" */
+    background-color: #4B00FF;
+    color: var(--color-text);
+    font-weight: 700;
+    border: 2px solid #4B00FF;
+    border-radius: 50px;
+    padding: 15px 40px;
+    text-decoration: none;
+    font-size: 1.5rem;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 5px 15px rgba(94, 63, 249, 0.4);
+}
+
+.btn-cta-bonos:hover {
+    background-color: #4B00FF;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(94, 63, 249, 0.6);
+}
+
+/* Responsividad */
+@media (max-width: 767px) {
+    .bonos-list {
+        max-width: 100%;
+        padding: 0 15px;
+    }
+    .bono-item {
+        padding: 15px;
+        text-align: center; /* Alineación del texto en móvil */
+    }
+    .bono-item p {
+        font-size: 1rem;
+    }
+}
